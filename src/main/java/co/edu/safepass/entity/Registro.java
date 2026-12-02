@@ -24,6 +24,9 @@ public class Registro {
         this.dispositivo = dispositivo;
     }
 
+    public void generarRegistro() {
+    }
+
     public void registrarEntrada() {
     }
 
