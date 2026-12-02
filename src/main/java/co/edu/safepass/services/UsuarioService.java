@@ -6,6 +6,13 @@ import java.util.Optional;
 
 public class UsuarioService {
 
+    public boolean iniciarSesion(String correo, String contrasena) {
+        return false;
+    }
+
+    public void cerrarSesion(int idUsuario) {
+    }
+
     public Usuario registrar(Usuario usuario) {
         return null;
     }

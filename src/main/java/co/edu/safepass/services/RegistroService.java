@@ -6,6 +6,10 @@ import java.util.Optional;
 
 public class RegistroService {
 
+    public Registro generarRegistro(Registro registro) {
+        return null;
+    }
+
     public Registro registrar(Registro registro) {
         return null;
     }
